@@ -13,7 +13,7 @@
   "sources": [
     {
       "id": "paper",
-      "description": "Author-supplied MIRA_FINAL.pdf, updated 26 September 2026"
+      "description": "MIRA, ICLR 2027"
     },
     {
       "id": "benchmark",
@@ -29,7 +29,7 @@
     },
     {
       "id": "yue3",
-      "description": "YuE2-3B component results in MIRA_FINAL.pdf, Table 3; fixed subset of 20 requests"
+      "description": "YuE2-3B component results in MIRA paper, Table 3; fixed subset of 20 requests"
     },
     {
       "id": "selected-trajectories",

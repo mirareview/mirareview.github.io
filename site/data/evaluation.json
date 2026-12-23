@@ -1,6 +1,6 @@
 {
   "benchmarkId": "MB-003",
-  "protocol": "MIRA_FINAL.pdf, Appendix B and Table 6 (1–20 item ratings; 1–5 system ratings; 95% Student-t confidence intervals for the study)",
+  "protocol": "MIRA paper, Appendix B and Table 7 (1–20 item ratings; 1–5 system ratings; 95% Student-t confidence intervals for the study)",
   "candidates": [
     {
       "label": "A",

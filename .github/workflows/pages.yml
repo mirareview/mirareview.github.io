@@ -1,4 +1,4 @@
-name: Publish anonymous website
+name: Publish MIRA website
 on:
   workflow_dispatch:
 permissions:

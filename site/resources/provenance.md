@@ -2,14 +2,14 @@
 
 | Content | Source | Treatment |
 | --- | --- | --- |
-| Downloadable paper and human-assessment protocol | Author-supplied MIRA_FINAL.pdf, updated 26 September 2026 | Download is the exact supplied PDF. Evaluation protocol reproduces Appendix B and Table 6. |
-| Main results | Author-supplied full MuRA-Bench table image, 21 September 2026 | 19 settings across refinement backends and direct API baselines; all 11 metrics transcribed at the supplied three-decimal precision. Includes YuE2-3B, Suno v6, Mureka V9.5, and StepAudio 3 Music. No aggregation recomputed. |
-| ACE-Step v1.5 Turbo component study | MIRA_FINAL.pdf, Table 3 and Appendix D.3 | Fixed subset of 20 requests. Direct uses B=1; Best-of-9, Tools + Best-of-9, Tools + Adaptive search, and Full MIRA use B=9. |
-| YuE2-3B component study | MIRA_FINAL.pdf, Table 3 and Appendix D.3 | Same fixed subset of 20 requests and five configurations. Displayed values match Table 3; numerical values are unchanged. |
+| Downloadable paper and human-assessment protocol | MIRA, ICLR 2027 | Download is the exact supplied PDF. Evaluation protocol summarizes Appendix B and Table 7. |
+| Main results | MIRA paper, Table 2 | 19 settings across refinement backends and direct API baselines; all 11 metrics shown on the 0–100 scale. Includes YuE2-3B, Suno v6, Mureka V9.5, and StepAudio 3 Music. No aggregation recomputed. |
+| ACE-Step v1.5 Turbo component study | MIRA paper, Table 3 and Appendix D.3 | Fixed subset of 20 requests. Direct uses B=1; Best-of-9, Tools + Best-of-9, Tools + Independent rewrites, Tools + Adaptive search, and Full MIRA use B=9. |
+| YuE2-3B component study | MIRA paper, Table 3 and Appendix D.3 | Same fixed subset of 20 requests and six configurations. Displayed values match Table 3; numerical values are unchanged. |
 | 100 requests and gold rubrics | Full-100 evaluation snapshot | Stable public IDs replace private IDs. Three examples are presented in the revision interface. No user logs or expert identities. |
 | Seven ACE-Step v1.5 Turbo examples | Local curated cases export; backend identified as ACE-Step v1.5 Turbo by the author | Request text, recorded prompts, selected item scores, and actual audio roles preserved. Chinese editorial descriptions adapted into English with narrower causal claims. |
 | Six additional trajectories | Author-selected export, 21 September 2026 | Three YuE2-3B and three SongGeneration2 Large cases. Parent / selected / root roles, prompts, all exported item scores and audio retained. Online MF scores only. |
-| Evaluation instructions | MIRA_FINAL.pdf, Appendix B and Table 6 | 1–20 item ratings; uncertain excluded; 1–5 system ratings with ties. Study means give 100 requests equal weight; two-sided 95% Student-t intervals, 99 degrees of freedom. Demo behavior is documented separately. |
+| Evaluation instructions | MIRA paper, Appendix B and Table 7 | 1–20 item ratings; uncertain excluded; 1–5 system ratings with ties. Repeated ratings of each clip are averaged first. Each rated request has equal weight. The two-sided 95% Student-t intervals use N − 1 degrees of freedom for N distinct rated requests. Demo behavior is documented separately. |
 | Evaluation candidates | Four real outputs for one request outside the curated case set | A/B/C/D; system mapping is not distributed. |
 
 ## Audio
@@ -32,8 +32,8 @@ The gallery separates 3 YuE trajectories, 3 SongGeneration2 trajectories, 4 ACE-
 
 The gallery contains 13 cases, including the three tool-grounding examples restored at the author's request. There are 42 unique audio tracks including the evaluation demo: approximately 1,195 MB of originals and 195 MB of MP3 previews. The public website serves only 320 kbps MP3 for both playback and downloads. Original WAV/FLAC files are retained locally and are not published.
 
-The downloadable manuscript is the author-supplied MIRA_FINAL.pdf, updated 26 September 2026. The human-assessment protocol follows its Appendix B and Table 6. The homepage audio comparison illustrates ACE-Step v1.5 Turbo outputs; case scores belong to individual examples, not aggregate experiment results.
+The downloadable manuscript is the ICLR 2027 paper. The human-assessment protocol follows its Appendix B and Table 7. The homepage audio comparison illustrates ACE-Step v1.5 Turbo outputs; case scores belong to individual examples, not aggregate experiment results.
 
 ## Website abstract
 
-The website abstract uses the full text supplied by the author, beginning “Text-to-music systems produce increasingly convincing audio”. Only PDF line wrapping and line-end word splits were removed. The downloadable PDF is the supplied MIRA_FINAL.pdf.
+The website abstract uses the full text supplied by the author, beginning “Text-to-music systems produce increasingly convincing audio”. Only PDF line wrapping and line-end word splits were removed. The downloadable PDF contains the full paper and appendix.
